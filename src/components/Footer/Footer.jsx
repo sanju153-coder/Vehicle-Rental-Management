@@ -83,7 +83,7 @@ function Footer() {
               ))}
             </div>
 
-            <p className="text-white text-xs mt-20 tracking-widest max-sm:tracking-normal max-sm:text-center max-sm:w-[70%]">COPYRIGHT © 2024 AUTOZONE BEST CAR RENTAL PRICE. ALL RIGHTS RESERVED.</p>
+            <p className="text-white text-xs mt-20 tracking-widest max-sm:tracking-normal max-sm:text-center max-sm:w-[70%]">COPYRIGHT © 2026 AUTOZONE BEST CAR RENTAL PRICE. ALL RIGHTS RESERVED.</p>
           </div>
         </div>
       </div>
